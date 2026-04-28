@@ -98,6 +98,14 @@
   opacity: 1;
 }
 
+@media (max-width: 767px) {
+  .historia-photo {
+    max-width: 280px;
+    margin: 0 auto;
+    display: block;
+  }
+}
+
 @media (min-width: 768px) {
   .historia-layout {
     grid-template-columns: 1fr 1.5fr;

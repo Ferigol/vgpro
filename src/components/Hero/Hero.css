@@ -2,8 +2,8 @@
   min-height: 100vh;
   display: flex;
   align-items: flex-end;
-  padding-top: 150px;
-  padding-bottom: 100px;
+  padding-top: clamp(100px, 18vw, 150px);
+  padding-bottom: clamp(60px, 10vw, 100px);
   position: relative;
   overflow: hidden;
   background-color: #0d0d0d;

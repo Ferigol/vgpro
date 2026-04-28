@@ -38,7 +38,7 @@
 .transformacion-slide {
   position: relative;
   flex-shrink: 0;
-  width: 240px;
+  width: clamp(180px, 55vw, 240px);
   aspect-ratio: 485 / 600;
   overflow: hidden;
 }
@@ -46,7 +46,7 @@
 .transformacion-slide {
   position: relative;
   flex-shrink: 0;
-  width: 240px;
+  width: clamp(180px, 55vw, 240px);
   aspect-ratio: 485 / 600;
   overflow: hidden;
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), z-index 0s;

@@ -70,3 +70,14 @@
   font-size: var(--fs-body);
   line-height: 1.7;
 }
+
+@media (max-width: 767px) {
+  .faq-question {
+    padding: var(--space-md);
+    font-size: 14px;
+  }
+
+  .faq-answer-inner {
+    padding: 0 var(--space-md) var(--space-md);
+  }
+}

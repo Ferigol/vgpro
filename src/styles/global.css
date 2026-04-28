@@ -190,7 +190,7 @@ p {
 }
 
 .btn-cta-fixed {
-  min-width: 380px;
+  min-width: min(380px, 100%);
   justify-content: center;
 }
 

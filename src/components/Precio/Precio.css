@@ -207,3 +207,27 @@
 .precio-pagos-logos img:hover {
   opacity: 1;
 }
+
+@media (max-width: 767px) {
+  .precio-card {
+    padding: var(--space-lg);
+  }
+
+  .precio-body {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .precio-garantia-img {
+    width: 120px;
+    order: -1;
+  }
+
+  .precio-pagos-inline {
+    justify-content: center;
+  }
+
+  .btn-cta-fixed {
+    width: 100%;
+  }
+}
