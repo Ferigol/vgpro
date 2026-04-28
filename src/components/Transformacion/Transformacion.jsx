@@ -87,7 +87,7 @@ export default function Transformacion() {
               <div className="transformacion-comparativa-slot">
                 <div className="transformacion-comparativa-label despues">DESPUÉS</div>
                 {pair.after
-                  ? <div className="transformacion-comparativa-img-area"><img src={pair.after} alt="Después" className="transformacion-comparativa-real-img" loading="lazy" /></div>
+                  ? <div className="transformacion-comparativa-img-area"><img src={pair.after} alt="Después" className="transformacion-comparativa-real-img transformacion-img-despues" loading="lazy" /></div>
                   : <div className="transformacion-comparativa-img-area"><span>Imagen DESPUÉS {i + 1}</span></div>
                 }
               </div>
