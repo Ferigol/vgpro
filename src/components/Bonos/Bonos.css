@@ -1,0 +1,115 @@
+.bonos {
+  position: relative;
+  overflow: hidden;
+}
+
+.bonos .bg-text {
+  bottom: 5%;
+  left: -5%;
+}
+
+.bonos-header {
+  margin-bottom: var(--space-xl);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.bonos-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.bonos-item {
+  padding: var(--space-lg);
+  display: flex;
+  gap: var(--space-md);
+  align-items: flex-start;
+  background: #161616;
+  position: relative;
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.bonos-item::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: 1px;
+  background: linear-gradient(180deg, #707070 0%, #000000 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bonos-item-overlay {
+  background: radial-gradient(ellipse at center, rgba(255, 90, 0, 0.30) 0%, transparent 70%);
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bonos-item-number,
+.bonos-item-content {
+  position: relative;
+  z-index: 1;
+}
+
+.bonos-item-number {
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 900;
+  background: linear-gradient(180deg, #ff5a00 0%, #b60606 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.bonos-item-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bonos-item-title {
+  font-size: var(--fs-h3);
+  font-weight: 800;
+  letter-spacing: var(--ls-heading);
+  line-height: 1.2;
+}
+
+.bonos-item-value {
+  font-size: var(--fs-small);
+  color: var(--c-gray-text);
+}
+
+.bonos-item-value span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.bonos-cta-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+@media (min-width: 768px) {
+  .bonos-list {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* 4 items fit evenly in 2 columns — no spanning needed */
+}

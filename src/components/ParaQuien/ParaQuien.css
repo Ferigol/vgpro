@@ -1,0 +1,83 @@
+.para-quien {
+  position: relative;
+  overflow: hidden;
+}
+
+.para-quien-header {
+  margin-bottom: var(--space-xl);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.para-quien-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+.para-quien-column {
+  padding: var(--space-lg);
+  border-radius: 16px;
+}
+
+.para-quien-column-title {
+  font-size: var(--fs-h3);
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: var(--space-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.para-quien-column-title .icon-yes {
+  color: var(--c-orange);
+  font-size: 20px;
+}
+
+.para-quien-column-title .icon-no {
+  color: var(--c-gray-text);
+  font-size: 20px;
+}
+
+.para-quien-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.para-quien-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  color: var(--c-gray-paragraph);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+}
+
+.para-quien-item .check {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+  font-size: 14px;
+}
+
+.para-quien-item .check.yes {
+  color: var(--c-orange);
+}
+
+.para-quien-item .check.no {
+  color: var(--c-gray-text);
+}
+
+@media (min-width: 768px) {
+  .para-quien-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

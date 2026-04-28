@@ -1,0 +1,52 @@
+:root {
+  /* ===== COLORS ===== */
+  --c-black: #161616;
+  --c-white: #FFFFFF;
+  --c-orange: #EB5D37;
+  --c-gray-card: #1C1C1C;
+  --c-gray-border: #2A2A2A;
+  --c-gray-text: #777777;
+  --c-gray-paragraph: #BBBBBB;
+
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-blur: 12px;
+
+  /* ===== TYPOGRAPHY ===== */
+  --ff-primary: 'Gilroy', sans-serif;
+  --ff-accent: 'Quercus', serif;
+
+  /* Scale */
+  --fs-display: clamp(60px, 10vw, 140px);
+  --fs-h1: clamp(40px, 6.5vw, 88px);
+  --fs-h2: clamp(28px, 4vw, 56px);
+  --fs-h3: clamp(18px, 2.2vw, 26px);
+  --fs-body: clamp(15px, 1.1vw, 18px);
+  --fs-small: clamp(13px, 0.9vw, 15px);
+  --fs-label: 12px;
+
+  /* Heading rhythm */
+  --lh-heading: 0.95;
+  --ls-heading: -0.02em;
+  --ls-label: 0.18em;
+  --ls-button: 0.08em;
+
+  /* ===== SPACING ===== */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 48px;
+  --space-xl: 80px;
+  --space-2xl: 120px;
+  --space-section: clamp(80px, 12vw, 160px);
+
+  /* ===== LAYOUT ===== */
+  --container-max: 1280px;
+  --container-padding: clamp(20px, 5vw, 80px);
+
+  /* ===== TRANSITIONS ===== */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-base: 0.4s;
+  --duration-slow: 0.8s;
+}

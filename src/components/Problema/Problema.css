@@ -1,0 +1,122 @@
+.problema {
+  position: relative;
+  overflow: hidden;
+}
+
+@keyframes pulseGlow {
+  0%   { transform: translate(-50%, -50%) scale(1); opacity: 0.25; }
+  50%  { transform: translate(-50%, -50%) scale(1.15); opacity: 0.35; }
+  100% { transform: translate(-50%, -50%) scale(1); opacity: 0.25; }
+}
+
+.problema::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(80, 80, 80, 0.25) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+  animation: pulseGlow 6s ease-in-out infinite;
+}
+
+
+.problema-header {
+  margin-bottom: var(--space-xl);
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.problema-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+.problema-card {
+  padding: 36px;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  border: none;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  position: relative;
+  z-index: 1;
+  background: #161616;
+  overflow: hidden;
+}
+
+.problema-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: 1px;
+  background: linear-gradient(180deg, #707070 0%, #000000 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.problema-card-overlay {
+  background: radial-gradient(ellipse at center, rgba(255, 90, 0, 0.30) 0%, transparent 70%);
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.problema-card--a,
+.problema-card--b {
+  background: #161616;
+}
+
+.problema-card-number {
+  font-size: 48px;
+  font-weight: 900;
+  background: linear-gradient(to right, #ff5a00 0%, #b60606 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.problema-card-text {
+  color: var(--c-gray-paragraph);
+  font-size: var(--fs-body);
+  line-height: 1.7;
+}
+
+.problema-cierre {
+  margin-top: var(--space-xl);
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.problema-cierre h3 {
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  color: var(--c-white);
+  line-height: 1.3;
+}
+
+@media (min-width: 768px) {
+  .problema-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+  }
+}

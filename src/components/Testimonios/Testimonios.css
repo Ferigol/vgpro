@@ -1,0 +1,128 @@
+.testimonios {
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonios-header {
+  margin-bottom: var(--space-xl);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.testimonios-video-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.testimonios-video-wrapper {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000;
+}
+
+.testimonios-video-wrapper iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.testimonios-video-placeholder {
+  aspect-ratio: 16/9;
+  background: var(--c-gray-card);
+  border: 1px solid var(--c-gray-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--c-gray-text);
+  font-size: var(--fs-small);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.testimonios-whatsapp {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.testimonios-quote {
+  padding: var(--space-lg);
+  position: relative;
+}
+
+.testimonios-quote::before {
+  content: '"';
+  position: absolute;
+  top: 12px;
+  left: 16px;
+  font-size: 48px;
+  font-weight: 900;
+  color: var(--c-orange);
+  opacity: 0.3;
+  line-height: 1;
+}
+
+.testimonios-quote p {
+  color: var(--c-gray-paragraph);
+  font-size: var(--fs-body);
+  font-style: italic;
+  line-height: 1.7;
+  padding-left: var(--space-lg);
+}
+
+.testimonios-cierre {
+  margin-bottom: var(--space-lg);
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.testimonios-cta-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.testimonios-cierre p {
+  color: var(--c-white);
+  font-weight: 600;
+  font-size: var(--fs-h3);
+  line-height: 1.3;
+}
+
+.testimonios-capturas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+  align-items: start;
+}
+
+.testimonios-captura-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+@media (min-width: 768px) {
+  .testimonios-video-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .testimonios-whatsapp {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .testimonios-capturas {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

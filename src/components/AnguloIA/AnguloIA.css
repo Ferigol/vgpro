@@ -1,0 +1,40 @@
+.angulo-ia {
+  position: relative;
+  overflow: hidden;
+}
+
+.angulo-ia-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+}
+
+.angulo-ia-left h2 {
+  max-width: 800px;
+}
+
+.angulo-ia-right {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.angulo-ia-right p {
+  color: var(--c-gray-paragraph);
+  font-size: var(--fs-body);
+  line-height: 1.8;
+}
+
+.angulo-ia-right p:last-child {
+  color: var(--c-white);
+  font-weight: 600;
+  font-size: var(--fs-h3);
+  line-height: 1.4;
+}
+
+@media (min-width: 768px) {
+  .angulo-ia-layout {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}

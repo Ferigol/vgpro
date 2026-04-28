@@ -1,0 +1,106 @@
+.historia {
+  position: relative;
+  overflow: hidden;
+}
+
+.historia .bg-text {
+  top: 10%;
+  right: -10%;
+}
+
+.historia-header {
+  margin-bottom: var(--space-xl);
+  text-align: center;
+}
+
+.historia-header h2 {
+  margin-bottom: var(--space-sm);
+}
+
+.historia-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+}
+
+.historia-photo {
+  width: 100%;
+  aspect-ratio: 3/4;
+  max-width: 400px;
+}
+
+.historia-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.historia-tagline {
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--c-gray-text);
+  margin-bottom: var(--space-sm);
+}
+
+.historia-content p {
+  color: var(--c-gray-paragraph);
+  font-size: var(--fs-body);
+  line-height: 1.8;
+}
+
+.historia-brands {
+  margin-top: var(--space-lg);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--c-gray-border);
+}
+
+.historia-brands-label {
+  color: var(--c-white);
+  font-weight: 600;
+  font-size: var(--fs-h3);
+  line-height: 1.3;
+  margin-bottom: var(--space-md);
+}
+
+.historia-brands-marquee {
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+}
+
+.historia-brands-track {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+  width: max-content;
+  animation: marquee 24s linear infinite;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.historia-brand-logo {
+  height: 51px;
+  width: auto;
+  opacity: 1;
+  filter: brightness(0) invert(1);
+  transition: filter 0.4s ease;
+}
+
+.historia-brand-logo:hover {
+  filter: brightness(0) invert(1) drop-shadow(0 0 6px rgba(255, 255, 255, 0.6));
+}
+
+.historia-brand-logo:hover {
+  opacity: 1;
+}
+
+@media (min-width: 768px) {
+  .historia-layout {
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+  }
+}

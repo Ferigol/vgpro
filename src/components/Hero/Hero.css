@@ -1,0 +1,231 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  padding-top: 150px;
+  padding-bottom: 100px;
+  position: relative;
+  overflow: hidden;
+  background-color: #0d0d0d;
+}
+
+.hero-left {
+  max-width: 580px;
+}
+
+.hero .label {
+  margin-bottom: 16px;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  width: 100%;
+}
+
+.hero-title {
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  line-height: 0.92;
+  letter-spacing: var(--ls-heading);
+  text-transform: none;
+  max-width: 900px;
+  margin-bottom: 32px;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 400;
+  line-height: 1.7;
+  max-width: 580px;
+  margin-bottom: 40px;
+}
+
+.hero-body {
+  color: var(--c-gray-text);
+  max-width: 560px;
+  font-size: var(--fs-small);
+  line-height: 1.7;
+}
+
+.hero-cta-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.hero-cta-group .btn-cta {
+  width: 100%;
+  max-width: 380px;
+  justify-content: center;
+}
+
+.hero-metrics {
+  display: flex;
+  gap: var(--space-lg);
+  flex-wrap: wrap;
+  margin-top: var(--space-md);
+}
+
+.hero-metric {
+  text-align: left;
+}
+
+.hero-metric-value {
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 800;
+  color: var(--c-orange);
+  line-height: 1;
+  letter-spacing: var(--ls-heading);
+}
+
+.hero-metric-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--c-gray-text);
+  margin-top: 6px;
+}
+
+/* === AVATAR STACK === */
+.hero-avatar-stack {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.hero-avatars {
+  display: flex;
+  align-items: center;
+}
+
+.hero-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #161616;
+  margin-left: -10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.hero-avatars .hero-avatar:first-child {
+  margin-left: 0;
+}
+
+.hero-avatar-count {
+  background: var(--c-orange);
+  color: #ffffff;
+  font-family: var(--ff-primary);
+  font-size: 10px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: -0.02em;
+}
+
+.hero-avatar-label {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.45);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+}
+
+/* === MOBILE IMAGE (inside hero-left) === */
+.hero-image-mobile {
+  display: block;
+  position: relative;
+  margin: var(--space-lg) auto;
+  text-align: center;
+}
+
+.hero-image-mobile img {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  display: block;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-image-glow--mobile {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 280px;
+  height: 140px;
+  background: radial-gradient(ellipse, rgba(255, 90, 0, 0.65) 0%, transparent 60%);
+  filter: blur(50px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* === DESKTOP IMAGE (separate grid column) === */
+.hero-image-desktop {
+  display: none;
+  margin-top: -45px;
+  position: relative;
+}
+
+.hero-image-glow {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 420px;
+  height: 180px;
+  background: radial-gradient(ellipse, rgba(255, 90, 0, 0.45) 0%, transparent 65%);
+  filter: blur(50px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-image-desktop img {
+  max-width: 600px;
+  width: 100%;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+}
+
+/* === FLOATING ANIMATION === */
+@keyframes hero-float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-12px); }
+}
+
+.hero-laptop-float {
+  animation: hero-float 5s ease-in-out infinite;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    align-items: center;
+    padding-top: 160px;
+  }
+
+  .hero-content {
+    grid-template-columns: 3fr 2fr;
+    gap: var(--space-xl);
+    align-items: center;
+  }
+
+  /* Hide mobile image, show desktop image */
+  .hero-image-mobile {
+    display: none;
+  }
+
+  .hero-image-desktop {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,120 @@
+.curso {
+  position: relative;
+  overflow: hidden;
+}
+
+.curso::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(80, 80, 80, 0.25) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+  animation: pulseGlow 6s ease-in-out infinite;
+}
+
+.curso .bg-text {
+  top: 5%;
+  left: -5%;
+}
+
+.curso-header {
+  margin-bottom: var(--space-xl);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.curso-header h2 {
+  margin-bottom: var(--space-sm);
+}
+
+.curso-subtitle {
+  color: var(--c-gray-paragraph);
+  font-size: var(--fs-body);
+}
+
+.curso-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.curso-module {
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  border: none;
+  position: relative;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              background 0.35s ease;
+}
+
+.curso-module:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.curso-module::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: 1px;
+  background: linear-gradient(180deg, #707070 0%, #000000 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 0;
+  transition: background 0.35s ease;
+}
+
+.curso-module:hover::before {
+  background: linear-gradient(180deg, #EB5D37 0%, #3d1a00 100%);
+}
+
+.curso-module-number {
+  font-size: 14px;
+  font-weight: 800;
+  background: linear-gradient(180deg, #ff5a00 0%, #b60606 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 0.1em;
+}
+
+.curso-module-title {
+  font-size: var(--fs-h3);
+  font-weight: 800;
+  text-transform: none;
+  letter-spacing: var(--ls-heading);
+  line-height: 1.1;
+}
+
+.curso-module-desc {
+  color: var(--c-gray-text);
+  font-size: var(--fs-small);
+  line-height: 1.6;
+}
+
+.curso-cta-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+@media (min-width: 768px) {
+  .curso-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

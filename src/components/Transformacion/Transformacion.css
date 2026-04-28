@@ -1,0 +1,204 @@
+.transformacion {
+  position: relative;
+  overflow: hidden;
+}
+
+.transformacion-header {
+  margin-bottom: var(--space-xl);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+/* === SLIDER === */
+@keyframes transformacion-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.transformacion-slider-container {
+  overflow: hidden;
+  margin-bottom: var(--space-xl);
+  mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+}
+
+.transformacion-slider-track {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+  animation: transformacion-scroll 32s linear infinite;
+}
+
+.transformacion-slider-container:hover .transformacion-slider-track {
+  animation-play-state: paused;
+}
+
+.transformacion-slide {
+  position: relative;
+  flex-shrink: 0;
+  width: 240px;
+  aspect-ratio: 485 / 600;
+  overflow: hidden;
+}
+
+.transformacion-slide {
+  position: relative;
+  flex-shrink: 0;
+  width: 240px;
+  aspect-ratio: 485 / 600;
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), z-index 0s;
+  z-index: 0;
+}
+
+.transformacion-slide:hover {
+  transform: scale(1.083);
+  z-index: 2;
+}
+
+.transformacion-slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: filter 0.4s ease;
+}
+
+.transformacion-slide-img.grayscale {
+  filter: grayscale(100%);
+}
+
+.transformacion-slide:hover .transformacion-slide-img {
+  filter: brightness(1.1);
+}
+
+/* Hover overlay — gradient + text */
+.transformacion-slide-info {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 20px 16px;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.80) 0%,
+    rgba(0, 0, 0, 0.4) 40%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.transformacion-slide:hover .transformacion-slide-info {
+  opacity: 1;
+}
+
+.transformacion-slide-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+  line-height: 1.3;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+}
+
+.transformacion-slide-country {
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.8);
+  white-space: nowrap;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+}
+
+/* === COMPARATIVA ANTES / DESPUÉS === */
+.transformacion-comparativa {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.transformacion-comparativa-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-sm);
+}
+
+.transformacion-comparativa-slot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.transformacion-comparativa-label {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--c-gray-border);
+}
+
+.transformacion-comparativa-label.antes {
+  color: var(--c-gray-text);
+}
+
+.transformacion-comparativa-label.despues {
+  color: var(--c-orange);
+}
+
+.transformacion-comparativa-img-area {
+  width: 100%;
+  aspect-ratio: 485 / 600;
+  background: var(--c-gray-card);
+  border: 1px dashed var(--c-gray-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--c-gray-text);
+  font-size: 12px;
+  text-align: center;
+  padding: var(--space-md);
+  position: relative;
+  overflow: hidden;
+}
+
+.transformacion-comparativa-real-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.transformacion-img-antes {
+  filter: grayscale(100%);
+}
+
+@media (max-width: 767px) {
+  .transformacion-comparativa {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* === CIERRE === */
+.transformacion-cierre {
+  max-width: 900px;
+  margin-top: var(--space-md);
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.transformacion-cierre p {
+  color: var(--c-white);
+  font-weight: 600;
+  font-size: var(--fs-h3);
+  line-height: 1.3;
+}
