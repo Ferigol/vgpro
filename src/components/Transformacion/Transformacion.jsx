@@ -11,14 +11,14 @@ const fadeUp = {
 };
 
 const slides = [
-  { src: '/alumno-1-benja.webp',     name: 'Benja Lira',       country: 'Chile',   flag: '🇨🇱' },
-  { src: '/alumno-2-aaron.webp',     name: 'Aarón Medina',     country: 'España',  flag: '🇪🇸' },
-  { src: '/alumno-3-omar.webp',      name: 'Omar Rodríguez',   country: 'Perú',    flag: '🇵🇪' },
-  { src: '/alumno-4-juanma.webp',    name: 'Juanma García',    country: 'México',  flag: '🇲🇽' },
-  { src: '/alumno-5-sarbast.webp',   name: 'Sarbast Miran',    country: 'Iraq',    flag: '🇮🇶' },
-  { src: '/alumno-6-pedro.webp',     name: 'Pedro Herrera',    country: 'México',  flag: '🇲🇽' },
-  { src: '/alumno-7-pat.webp',       name: 'Patekeke',         country: 'Camerún', flag: '🇨🇲' },
-  { src: '/alumno-8-raul.webp',      name: 'Raúl Gonzales',    country: 'Chipre',  flag: '🇨🇾' },
+  { src: '/alumno-1-benja.webp',     name: 'Benja Lira',       country: 'CHILE',   flag: '🇨🇱' },
+  { src: '/alumno-2-aaron.webp',     name: 'Aarón Medina',     country: 'ESPAÑA',  flag: '🇪🇸' },
+  { src: '/alumno-3-omar.webp',      name: 'Omar Rodríguez',   country: 'PERÚ',    flag: '🇵🇪' },
+  { src: '/alumno-4-juanma.webp',    name: 'Juanma García',    country: 'MÉXICO',  flag: '🇲🇽' },
+  { src: '/alumno-5-sarbast.webp',   name: 'Sarbast Miran',    country: 'IRAQ',    flag: '🇮🇶' },
+  { src: '/alumno-6-pedro.webp',     name: 'Pedro Herrera',    country: 'MÉXICO',  flag: '🇲🇽' },
+  { src: '/alumno-7-pat.webp',       name: 'Patekeke',         country: 'CAMERÚN', flag: '🇨🇲' },
+  { src: '/alumno-8-raul.webp',      name: 'Raúl Gonzales',    country: 'CHIPRE',  flag: '🇨🇾' },
 ];
 
 const duplicated = [...slides, ...slides];
