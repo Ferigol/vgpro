@@ -73,8 +73,8 @@ export default function Transformacion() {
           viewport={{ once: true, amount: 0.2 }}
         >
           {[
-            { before: '/alumno-9-omar.webp', after: '/alumno-10-omar.webp' },
-            { before: '/alumno-11-aaron.webp', after: '/alumno-12-aaron.webp' },
+            { before: '/alumno-9-omar.webp',  after: '/alumno-10-omar.webp',  name: 'Omar Rodríguez', country: 'Perú',   flag: '🇵🇪' },
+            { before: '/alumno-11-aaron.webp', after: '/alumno-12-aaron.webp', name: 'Aarón Medina',   country: 'España', flag: '🇪🇸' },
           ].map((pair, i) => (
             <div key={i} className="transformacion-comparativa-pair">
               <div className="transformacion-comparativa-slot">
@@ -87,7 +87,13 @@ export default function Transformacion() {
               <div className="transformacion-comparativa-slot">
                 <div className="transformacion-comparativa-label despues">DESPUÉS</div>
                 {pair.after
-                  ? <div className="transformacion-comparativa-img-area"><img src={pair.after} alt="Después" className="transformacion-comparativa-real-img transformacion-img-despues" loading="lazy" /></div>
+                  ? <div className="transformacion-comparativa-img-area">
+                      <img src={pair.after} alt="Después" className="transformacion-comparativa-real-img transformacion-img-despues" loading="lazy" />
+                      <div className="transformacion-comparativa-info">
+                        <span className="transformacion-comparativa-name">{pair.name}</span>
+                        <span className="transformacion-comparativa-country">{pair.country} {pair.flag}</span>
+                      </div>
+                    </div>
                   : <div className="transformacion-comparativa-img-area"><span>Imagen DESPUÉS {i + 1}</span></div>
                 }
               </div>
