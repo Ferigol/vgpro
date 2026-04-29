@@ -1,6 +1,16 @@
 @import './fonts.css';
 @import './variables.css';
 
+/* ===== IMAGE PROTECTION ===== */
+img {
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
 /* ===== RESET ===== */
 *, *::before, *::after {
   margin: 0;

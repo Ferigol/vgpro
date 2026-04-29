@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import './styles/global.css';
 
 import Navbar from './components/Navbar/Navbar';
@@ -17,6 +18,16 @@ import Footer from './components/Footer/Footer';
 import StickyCTA from './components/StickyCTA/StickyCTA';
 
 export default function App() {
+  useEffect(() => {
+    const block = (e) => e.preventDefault();
+    document.addEventListener('contextmenu', (e) => {
+      if (e.target.tagName === 'IMG') block(e);
+    });
+    document.addEventListener('dragstart', (e) => {
+      if (e.target.tagName === 'IMG') block(e);
+    });
+  }, []);
+
   return (
     <>
       <Navbar />
